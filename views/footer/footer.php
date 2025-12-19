@@ -1,0 +1,75 @@
+<main>
+	
+	<!-- Footer site -->
+<footer class="footer-container color-scheme-dark">
+   <div class="container main-footer">
+        <aside class="footer-sidebar widget-area row" role="complementary">
+	        <section id="halink_footer_about-3" class="widget-odd widget-first widget-1 col-lg-4 widget halink_footer_about footer-column footer-column-halink_footer_about-3 col-12">
+	            <div class="textwidget">
+	              	<div class="footer-logo" style="max-width: 80%; margin-bottom: 10px;">
+	                	<a href="?act=home" class="woodmart-logo woodmart-main-logo" rel="home"> 
+	                    	<img src="public/images/logo.png" alt="TD SHOP" style="max-width: 245px;"> 
+	                	</a>
+	              </div>
+	              <p>SugarTown là điểm đến của những tín đồ hảo ngọt, nơi các xu hướng làm bánh tinh tế được cập nhật và sáng tạo mỗi ngày. Với không gian ấm cúng, hiện đại và dịch vụ tận tâm, chu đáo, SugarTown cam kết mang lại trải nghiệm ẩm thực ngọt ngào và hoàn hảo nhất cho bạn.</p>
+	              	<div style="line-height: 2;">
+		                <i class="fa fa-location-arrow" style="width: 15px; text-align: center; margin-right: 4px; color: #676767;"></i> Ngũ Hành Sơn, Đà Nẵng<br>
+		                <i class="fa fa-mobile" style="width: 15px; text-align: center; margin-right: 4px; color: #676767;"></i> Điện thoại: 0123.456.789<br>
+		                <i class="fa fa-envelope-o" style="width: 15px; text-align: center; margin-right: 4px; color: #676767;"></i> Email: sugartown@gmail.com
+	            	</div>
+	            </div>
+	        </section>
+        
+			<section id="nav_menu-2" class="widget-odd widget-3 col-lg-3 widget widget_nav_menu footer-column footer-column-nav_menu-2 col-12">
+				<h5 class="widget-title">Sản phẩm</h5>
+				<div class="menu-footer-san-pham-container">
+					<ul id="menu-footer-san-pham" class="menu">
+						<li id="menu-item-254" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat "><a href="#">Bánh Nướng</a></li>
+						<li id="menu-item-255" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat "><a href="#">Bánh Lạnh</a></li>
+						<li id="menu-item-256" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat "><a href="#">Bánh Cookies</a></li>
+						<li id="menu-item-257" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat "><a href="#">Bánh Cấp Đông</a></li>
+						<li id="menu-item-258" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat "><a href="#">Bánh Kem</a></li>
+						
+					</ul>
+				</div>
+			</section>
+			<section id="nav_menu-3" class="widget-even widget-4 col-lg-3 widget widget_nav_menu footer-column footer-column-nav_menu-3 col-12">
+				<h5 class="widget-title">Chính sách đổi trả</h5>
+				<div class="menu-footer-cs-doi-tra-container">
+					<ul id="menu-footer-cs-doi-tra" class="menu">
+						<li id="menu-item-260" class="menu-item menu-item-type-post_type menu-item-object-page "><a href="">Chính sách mua hàng</a></li>
+						<li id="menu-item-261" class="menu-item menu-item-type-post_type menu-item-object-page "><a href="">Chính sách đổi trả</a></li>
+						<li id="menu-item-264" class="menu-item menu-item-type-post_type menu-item-object-page "><a href="">Giỏ hàng</a></li>
+						<li id="menu-item-263" class="menu-item menu-item-type-post_type menu-item-object-page "><a href="">Thanh toán</a></li>
+						<li id="menu-item-262" class="menu-item menu-item-type-post_type menu-item-object-page "><a href="">Tài khoản</a></li>
+						<li id="menu-item-265" class="menu-item menu-item-type-post_type menu-item-object-page "><a href="">Giới thiệu</a></li>
+					</ul>
+				</div>
+			</section>
+			<section id="nav_menu-4" class="widget-odd widget-last widget-5 col-lg-2 widget widget_nav_menu footer-column footer-column-nav_menu-4 col-12">
+				<h5 class="widget-title">Tin tức</h5>
+				<div class="menu-footer-san-pham-container">
+					<ul id="menu-footer-san-pham-1" class="menu">
+						<li class="menu-item menu-item-type-taxonomy menu-item-object-product_cat "><a href="#">Bánh Nướng </a></li>
+						<li class="menu-item menu-item-type-taxonomy menu-item-object-product_cat "><a href="#">Bánh Lạnh</a></li>
+						<li class="menu-item menu-item-type-taxonomy menu-item-object-product_cat "><a href="#">Bánh Cookies</a></li>
+						<li class="menu-item menu-item-type-taxonomy menu-item-object-product_cat"><a href="#">Bánh Cấp Đông</a></li>
+						<li class="menu-item menu-item-type-taxonomy menu-item-object-product_cat "><a href="#">Bánh Kem</a></li>
+						
+					</ul>
+				</div>
+			</section> 
+		</aside>
+	</div>   
+	<div class="copyrights-wrapper copyrights-two-columns">
+    	<div class="container">
+        	<div class="min-footer">
+          		<div class="col-left reset-mb-12"> 
+              		<small>Copyright © 2025 SugarTown Bakery. All rights reserved.</small>
+      				</div>
+        	</div>
+    	</div>
+	</div>        
+</footer>
+
+</main>
